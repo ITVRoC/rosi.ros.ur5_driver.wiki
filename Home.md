@@ -21,7 +21,7 @@ For using the ur_robot_driver with a real robot you need to install the external
 
 Note: For installing this URCap a minimal PolyScope version of 3.7 or 5.1 (in case of e-Series) is necessary.
 
-#adicionar informação de como instalar o polyscope
+To install PolyScope, enter [here](https://www.universal-robots.com/download/?option=54393#section16632) and download URSIM 3.10. (must use java 8-jdk to install) then follow the instructions presented on the link
 
 For installing the necessary URCap and creating a program, please see the individual tutorials on how to [setup a CB3 robot](https://github.com/UniversalRobots/Universal_Robots_ROS_Driver/blob/master/ur_robot_driver/doc/install_urcap_cb3.md) or how to [setup an e-Series robot](https://github.com/UniversalRobots/Universal_Robots_ROS_Driver/blob/master/ur_robot_driver/doc/install_urcap_e_series.md).
 
