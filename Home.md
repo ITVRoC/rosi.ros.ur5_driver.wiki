@@ -23,7 +23,7 @@ Note: For installing this URCap a minimal PolyScope version of 3.7 or 5.1 (in ca
 
 To install PolyScope, enter [here](https://www.universal-robots.com/download/?option=54393#section16632) and download URSIM 3.10. (must use java 8-jdk to install) then follow the instructions presented on the link
 
-*CAUTION*
+**CAUTION**
 After PolyScope installation all ros version will be removed, so you have to install ir again.
 
 For installing the necessary URCap and creating a program, please see the individual tutorials on how to [setup a CB3 robot](https://github.com/UniversalRobots/Universal_Robots_ROS_Driver/blob/master/ur_robot_driver/doc/install_urcap_cb3.md) or how to [setup an e-Series robot](https://github.com/UniversalRobots/Universal_Robots_ROS_Driver/blob/master/ur_robot_driver/doc/install_urcap_e_series.md).
